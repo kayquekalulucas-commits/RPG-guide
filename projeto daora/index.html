@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Forja de Personagens</title>
+</head>
+<body>
+
+  <h1>Forja de Personagens</h1>
+
+  <label>Raça:</label>
+  <select id="raca">
+    <option value="humano">Humano</option>
+    <option value="elfo">Elfo</option>
+    <option value="anao">Anão</option>
+  </select>
+
+  <br><br>
+
+  <label>Classe:</label>
+  <select id="classe">
+    <option value="guerreiro">Guerreiro</option>
+    <option value="mago">Mago</option>
+    <option value="ladino">Ladino</option>
+  </select>
+
+  <br><br>
+
+  <button onclick="criarPersonagem()">Criar Personagem</button>
+
+  <h2 id="titulo"></h2>
+  <p id="descricao"></p>
+  <p id="atributos"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
